@@ -607,7 +607,7 @@ function HomePage({}: HomePageProps) {
         {/* Header with Navbar - Full Width */}
         <div className="home-page-header">
           <div className={`header-navbar-wrapper ${showNavbar ? 'navbar-visible' : 'navbar-hidden'}`}>
-            <Navbar hideLogo={true} />
+            <Navbar />
           </div>
           
           {/* Split Design - Left and Right Sections */}

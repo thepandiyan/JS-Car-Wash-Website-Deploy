@@ -87,7 +87,7 @@ function GalleryPage() {
 
   return (
     <div className="gallery-page">
-      <Navbar className="fixed-navbar" hideLogo={true} />
+      <Navbar className="fixed-navbar" />
       {/* Page Heading Section */}
       <section className="page-heading-section">
         <div className="page-heading-overlay"></div>

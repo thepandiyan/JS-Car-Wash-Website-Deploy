@@ -39,7 +39,7 @@ function CheckoutPage() {
   if (cartItems.length === 0) {
     return (
       <div className="checkout-page">
-        <Navbar className="fixed-navbar" hideLogo={true} />
+        <Navbar className="fixed-navbar" />
         <div className="checkout-empty">
           <div className="checkout-empty-icon">
             <i className="fas fa-shopping-cart"></i>
@@ -59,7 +59,7 @@ function CheckoutPage() {
 
   return (
     <div className="checkout-page">
-      <Navbar className="fixed-navbar" hideLogo={true} />
+      <Navbar className="fixed-navbar" />
       
       {/* Page Heading */}
       <section className="checkout-heading-section">

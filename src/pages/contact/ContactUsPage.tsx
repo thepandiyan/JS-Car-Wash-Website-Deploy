@@ -27,7 +27,7 @@ function ContactUsPage() {
 
   return (
     <div className="contact-page" id="contact">
-      <Navbar className="fixed-navbar" hideLogo={true} />
+      <Navbar className="fixed-navbar" />
       {/* Page Heading Section */}
       <section className="page-heading-section">
         <div className="page-heading-overlay"></div>
