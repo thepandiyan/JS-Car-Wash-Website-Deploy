@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useMemo, useCallback } from 'react'
+import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import Navbar from '../../components/navbar/Navbar'
@@ -414,21 +414,9 @@ function BookingPage() {
     return total
   }
 
-  // Get service text
-  const getServiceText = () => {
-    if (selectedServices.includes('carwash') && selectedServices.includes('cardetailing')) {
-      return 'Car Wash, Car Detailing'
-    } else if (selectedServices.includes('carwash')) {
-      return 'Car Wash'
-    } else if (selectedServices.includes('cardetailing')) {
-      return 'Car Detailing'
-    }
-    return ''
-  }
-
   return (
     <div className="booking-page">
-      <Navbar className="fixed-navbar" hideLogo={true} />
+      <Navbar className="fixed-navbar" />
       {/* Page Heading Section */}
       <section className="page-heading-section">
         <div className="page-heading-overlay"></div>

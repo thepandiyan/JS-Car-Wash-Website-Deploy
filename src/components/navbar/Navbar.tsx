@@ -10,10 +10,9 @@ import './Navbar.css'
 interface NavbarProps {
   onNavigate?: () => void
   className?: string
-  hideLogo?: boolean
 }
 
-function Navbar({ onNavigate, className = '', hideLogo = false }: NavbarProps) {
+function Navbar({ onNavigate, className = '' }: NavbarProps) {
   const location = useLocation()
   const navigate = useNavigate()
   const { openCart, getTotalItems } = useCart()
